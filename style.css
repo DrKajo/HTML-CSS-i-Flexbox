@@ -1,0 +1,73 @@
+/* Reset podstawowy - usuwa domyślne marginesy i paddingi, ustawia box-sizing na border-box dla przewidywalnych wymiarów elementów */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Stylowanie głównego tła i czcionki strony */
+body {
+    font-family: Arial, sans-serif; /* Ustawia czcionkę bezszeryfową */
+    background: #f5f5f5;           /* Jasnoszare tło strony */
+    padding: 50px 20px;            /* Odstęp od krawędzi strony */
+}
+
+/* Sekcja usług - kontener na wszystkie karty usług */
+.services {
+    max-width: 900px;        /* Maksymalna szerokość kontenera usług */
+    margin: 0 auto;          /* Wyśrodkowanie sekcji na stronie */
+}
+
+.services h1 {
+    text-align: center;      /* Wyśrodkowanie tekstu nagłówka */
+    color: #333;             /* Ciemnoszary kolor tekstu */
+    margin-bottom: 50px;     /* Odstęp pod nagłówkiem */
+    font-size: 2.5em;        /* Duży rozmiar czcionki nagłówka */
+}
+
+/* Siatka kart - układ kart w rzędzie, zawijanie przy braku miejsca */
+.ServiceBox {
+    display: flex;           /* Użycie Flexboxa do układu kart */
+    flex-wrap: wrap;         /* Zawijanie kart do nowego wiersza gdy brak miejsca */
+    gap: 30px;               /* Odstęp między kartami */
+}
+
+/* Pojedyncza karta usługi - stylowanie każdej karty */
+.ServiceBox {
+    flex: 1 1 45%;           /* Karta zajmuje min. 45% szerokości, rośnie i kurczy się */
+    min-width: 300px;        /* Minimalna szerokość karty */
+    background: white;       /* Białe tło karty */
+    padding: 25px;           /* Wewnętrzny odstęp */
+    border-radius: 8px;      /* Zaokrąglone rogi karty */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Delikatny cień pod kartą */
+    text-align: center;      /* Wyśrodkowanie tekstu w karcie */
+    transition: transform 0.3s, box-shadow 0.3s; /* Animacja przy najechaniu */
+}
+
+/* Efekt hover na karcie - animacja podniesienia i mocniejszego cienia */
+.ServiceBox:hover {
+    transform: translateY(-5px); /* Podniesienie karty o 5px w górę */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); /* Mocniejszy cień przy najechaniu */
+}
+
+/* Ikona - okrągła, kolorowa grafika na górze karty */
+.icon {
+    width: 60px;                      /* Szerokość ikony */
+    height: 60px;                     /* Wysokość ikony */
+    background: linear-gradient(135deg, #667eea, #764ba2); /* Gradient tła ikony */
+    margin: 0 auto 15px;              /* Wyśrodkowanie ikony i odstęp poniżej */
+    border-radius: 50%;               /* Ikona okrągła */
+}
+
+/* Tytuł karty usługi */
+.ServiceBox h3 {
+    color: #333;                      /* Ciemnoszary kolor tekstu */
+    margin-bottom: 10px;              /* Odstęp pod tytułem */
+    font-size: 1.5em;                 /* Większy rozmiar czcionki */
+}
+
+/* Opis usługi - tekst pod tytułem */
+.ServiceBox p {
+    color: #666;                      /* Średnioszary kolor tekstu */
+    line-height: 1.6;                 /* Zwiększony odstęp między liniami tekstu */
+}
